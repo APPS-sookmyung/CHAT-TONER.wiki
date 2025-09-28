@@ -8,6 +8,8 @@ ChatToner는 개인화된 톤 변환 시스템으로, 다음과 같은 아키텍
 - **NestJS Gateway**: API 게이트웨이 (포트 4000)
 - **Python Backend**: FastAPI 기반 ML/AI 처리 (포트 5001)
 
+클라이언트 배포 URL: https://client-184664486594.asia-northeast3.run.app
+
 ## 전체 API 엔드포인트 목록
 
 **Base URL**: `http://localhost:5001/api/v1`
