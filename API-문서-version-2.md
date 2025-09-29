@@ -31,13 +31,11 @@
 | 대분류 | 중분류 | 소분류 | 엔드포인트 | 메서드 |
 |--------|--------|---------|-----------|---------|
 | **품질 분석** | 드롭다운 옵션 | 옵션 조회 | `/api/v1/quality/company/options` | GET |
-| | 기업 분석 | 텍스트 품질 분석 | `/api/v1/quality/company/analyze` | POST |
-| | | 사용자 피드백 저장 | `/api/v1/quality/company/feedback` | POST |
+| | 기업 설정 | 테스트 설정 생성 | `/api/v1/quality/company/test-setup` | POST |
+| | | 설정 상태 확인 | `/api/v1/quality/company/{company_id}/status` | GET |
+| | 기업 분석 | 기업 텍스트 품질 분석 | `/api/v1/quality/company/analyze` | POST |
+| | 기업 분석 | 사용자 피드백 저장 | `/api/v1/quality/company/feedback` | POST |
 | | | 최종 텍스트 생성 | `/api/v1/quality/company/generate-final` | POST |
-| | 기업 설정 | 설정 상태 확인 | `/api/v1/quality/company/{company_id}/status` | GET |
-| | | 테스트 설정 생성 | `/api/v1/quality/company/{company_id}/test-setup` | POST |
-| | 품질 분석 | 기본 품질 분석 | `/api/v1/quality_analyze/analyze` | POST |
-| | | 개선 제안 | `/api/v1/quality_analyze/suggestions` | POST |
 
 ### 4. 사용자 프로필 및 개인화
 | 대분류 | 중분류 | 소분류 | 엔드포인트 | 메서드 |
