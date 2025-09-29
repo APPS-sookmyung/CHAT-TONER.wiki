@@ -46,18 +46,22 @@ ChatToner는 개인화된 톤 변환 시스템으로, 다음과 같은 아키텍
 | POST | `/kb/upload` | 지식베이스 문서 업로드 | multipart/form-data |
 | POST | `/kb/query` | 지식베이스 검색 | KBQueryRequest |
 
-### 사용자 프로필 (Profile)
+### 사용자 프로필 및 피드백 (User Profile & Feedback)
 | 메서드 | 엔드포인트 | 설명 | 요청 타입 |
 |--------|------------|------|----------|
-| POST | `/profile/analyze` | 프로필 분석 | ProfileAnalysisRequest |
+| POST | `/feedback` | 변환 결과 평가 | FeedbackRequest |
 | GET | `/profile/{user_id}` | 프로필 조회 | - |
-| PUT | `/profile/{user_id}` | 프로필 업데이트 | ProfileUpdateRequest |
+| PUT | `/profile/{user_id}/negative-prompts` | 네거티브 프롬프트 수정 | NegativePromptUpdate |
 
 ### 제안 및 재작성 (Suggest)
 | 메서드 | 엔드포인트 | 설명 | 요청 타입 |
 |--------|------------|------|----------|
 | POST | `/suggest/rewrite` | 텍스트 재작성 제안 | RewriteRequest |
 | POST | `/suggest/improve` | 텍스트 개선 제안 | ImprovementRequest |
+
+### 기업 프로필 및 설문조사 (Company Profile & Surveys)
+| 메서드 | 엔드포인트 | 설명 | 요청 타입 |
+| POST | `/surveys/company/{company_id}` | 기업용 설문조사 및 프로필 생성 | CompanySurvey |
 
 ### 프로토콜 구축용 설문조사 (Surveys)
 | 메서드 | 엔드포인트 | 설명 | 요청 타입 |
@@ -86,7 +90,6 @@ ChatToner는 개인화된 톤 변환 시스템으로, 다음과 같은 아키텍
 | 게이트웨이 경로 | 백엔드 경로 | 설명 |
 |----------------|-------------|------|
 | POST `/conversion/convert` | `/api/v1/conversion/convert` | 톤 변환 |
-| POST `/finetune/convert` | `/api/v1/finetune/convert` | 파인튜닝 변환 |
 | POST `/feedback` | `/api/v1/feedback/` | 피드백 제출 |
 
 
