@@ -5,11 +5,6 @@
 |--------|--------|---------|-----------|---------|
 | **톤 변환** | 기본 변환 | 텍스트 톤 변환 | `/api/v1/conversion/convert` | POST |
 | | | 변환 테스트 | `/api/v1/conversion/test` | GET |
-| | 고급 변환 | 파인튜닝 모델 변환 | `/api/v1/finetune/convert` | POST |
-| | | 모델 생성 | `/api/v1/finetune/generate` | POST |
-| | | 형식 변환 | `/api/v1/finetune/formal` | POST |
-| | | 사용자 요청 변환 | `/api/v1/finetune/user-request` | POST |
-| | | 헬스체크 | `/api/v1/finetune/health` | GET |
 | | 피드백 시스템 | 피드백 제출 | `/api/v1/feedback/` | POST |
 | | | 피드백 통계 | `/api/v1/feedback/stats/{user_id}` | GET |
 
@@ -17,12 +12,12 @@
 | 대분류 | 중분류 | 소분류 | 엔드포인트 | 메서드 |
 |--------|--------|---------|-----------|---------|
 | **문서 관리** | 일반 문서 | 문서 업로드 | `/api/v1/documents/upload` | POST |
-| | | 텍스트 문서 처리 | `/api/v1/documents/ingest` | POST |
+| | | 텍스트 문서 처리 | `/api/v1/documents/ingest-text` | POST |
 | | 기업 문서 | 기업 문서 업로드 | `/api/v1/company/documents/upload` | POST |
 | | 지식베이스 | KB 문서 업로드 | `/api/v1/kb/upload` | POST |
 | | | KB 검색 | `/api/v1/kb/query` | POST |
 | | RAG 시스템 | 문서 인제스트 | `/api/v1/rag/ingest` | POST |
-| | | RAG 질의응답 | `/api/v1/rag/query` | POST |
+| | | RAG 질의응답 | `/api/v1/rag/ask` | POST |
 | | | RAG 상태 확인 | `/api/v1/rag/status` | GET |
 | | | 문법 분석 | `/api/v1/rag/analyze-grammar` | POST |
 | | | 표현 제안 | `/api/v1/rag/suggest-expressions` | POST |
