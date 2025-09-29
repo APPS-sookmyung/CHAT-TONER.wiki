@@ -1,6 +1,6 @@
-## 📋 전체 기능 리스트 (대분류/중분류/소분류)
+##  전체 기능 리스트 (대분류/중분류/소분류)
 
-### 1. 🎯 핵심 톤 변환 기능
+### 1. 핵심 톤 변환 기능
 | 대분류 | 중분류 | 소분류 | 엔드포인트 | 메서드 |
 |--------|--------|---------|-----------|---------|
 | **톤 변환** | 기본 변환 | 텍스트 톤 변환 | `/api/v1/conversion/convert` | POST |
@@ -9,24 +9,11 @@
 | | | 모델 생성 | `/api/v1/finetune/generate` | POST |
 | | | 형식 변환 | `/api/v1/finetune/formal` | POST |
 | | | 사용자 요청 변환 | `/api/v1/finetune/user-request` | POST |
-| | | 파인튜닝 상태 | `/api/v1/finetune/status` | GET |
 | | | 헬스체크 | `/api/v1/finetune/health` | GET |
 | | 피드백 시스템 | 피드백 제출 | `/api/v1/feedback/` | POST |
 | | | 피드백 통계 | `/api/v1/feedback/stats/{user_id}` | GET |
 
-### 2. 🏢 기업용 품질 분석 (Enterprise)
-| 대분류 | 중분류 | 소분류 | 엔드포인트 | 메서드 |
-|--------|--------|---------|-----------|---------|
-| **품질 분석** | 드롭다운 옵션 | 옵션 조회 | `/api/v1/quality/company/options` | GET |
-| | 기업 분석 | 텍스트 품질 분석 | `/api/v1/quality/company/analyze` | POST |
-| | | 사용자 피드백 저장 | `/api/v1/quality/company/feedback` | POST |
-| | | 최종 텍스트 생성 | `/api/v1/quality/company/generate-final` | POST |
-| | 기업 설정 | 설정 상태 확인 | `/api/v1/quality/company/{company_id}/status` | GET |
-| | | 테스트 설정 생성 | `/api/v1/quality/company/{company_id}/test-setup` | POST |
-| | 품질 분석 | 기본 품질 분석 | `/api/v1/quality_analyze/analyze` | POST |
-| | | 개선 제안 | `/api/v1/quality_analyze/suggestions` | POST |
-
-### 3. 📚 문서 및 지식 관리
+### 2. 문서 및 지식 관리
 | 대분류 | 중분류 | 소분류 | 엔드포인트 | 메서드 |
 |--------|--------|---------|-----------|---------|
 | **문서 관리** | 일반 문서 | 문서 업로드 | `/api/v1/documents/upload` | POST |
@@ -40,7 +27,19 @@
 | | | 문법 분석 | `/api/v1/rag/analyze-grammar` | POST |
 | | | 표현 제안 | `/api/v1/rag/suggest-expressions` | POST |
 
-### 4. 👤 사용자 프로필 및 개인화
+### 3. 기업용 품질 분석 (Enterprise)
+| 대분류 | 중분류 | 소분류 | 엔드포인트 | 메서드 |
+|--------|--------|---------|-----------|---------|
+| **품질 분석** | 드롭다운 옵션 | 옵션 조회 | `/api/v1/quality/company/options` | GET |
+| | 기업 분석 | 텍스트 품질 분석 | `/api/v1/quality/company/analyze` | POST |
+| | | 사용자 피드백 저장 | `/api/v1/quality/company/feedback` | POST |
+| | | 최종 텍스트 생성 | `/api/v1/quality/company/generate-final` | POST |
+| | 기업 설정 | 설정 상태 확인 | `/api/v1/quality/company/{company_id}/status` | GET |
+| | | 테스트 설정 생성 | `/api/v1/quality/company/{company_id}/test-setup` | POST |
+| | 품질 분석 | 기본 품질 분석 | `/api/v1/quality_analyze/analyze` | POST |
+| | | 개선 제안 | `/api/v1/quality_analyze/suggestions` | POST |
+
+### 4. 사용자 프로필 및 개인화
 | 대분류 | 중분류 | 소분류 | 엔드포인트 | 메서드 |
 |--------|--------|---------|-----------|---------|
 | **프로필 관리** | 기본 설정 | 프로필 조회 | `/api/v1/profile/{user_id}` | GET |
@@ -56,7 +55,7 @@
 | | | 네거티브 프롬프트 관리 | (내부 프로세스) | - |
 | | | 선호 표현 패턴 학습 | (내부 프로세스) | - |
 
-### 5. 📝 텍스트 제안 및 개선
+### 5. 텍스트 제안 및 개선
 | 대분류 | 중분류 | 소분류 | 엔드포인트 | 메서드 |
 |--------|--------|---------|-----------|---------|
 | **텍스트 개선** | 재작성 제안 | 텍스트 재작성 제안 | `/api/v1/suggest/rewrite` | POST |
@@ -73,7 +72,7 @@
 | | | 일관성 있는 톤 유지 | `/api/v1/suggest/finalize` | POST |
 | | | 완성된 텍스트 출력 | `/api/v1/suggest/finalize` | POST |
 
-### 6. 📊 피드백 및 통계
+### 6. 피드백 및 통계
 | 대분류 | 중분류 | 소분류 | 엔드포인트 | 메서드 |
 |--------|--------|---------|-----------|---------|
 | **데이터 수집** | 사용자 피드백 | 피드백 제출 | `/api/v1/feedback/` | POST |
